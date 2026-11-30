@@ -2,6 +2,8 @@
 
 My individual repository for SkillRack and LeetCode solved-problem screenshots.
 
+**LeetCode profile:** [Aswin333csbs](https://leetcode.com/u/Aswin333csbs/)
+
 ## Screenshots
 
 - [LeetCode](./LeetCode/)
